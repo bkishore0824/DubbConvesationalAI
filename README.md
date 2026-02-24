@@ -1,5 +1,5 @@
 
-# AweTales Hackathon (Notebooks)
+# Repo Description (Notebooks)
 
 This repo contains two working notebooks:
 
